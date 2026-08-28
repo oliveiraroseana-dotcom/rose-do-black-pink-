@@ -1,0 +1,23 @@
+conteúdo sem atrapalhar a leitura.
+      </p>
+      
+      <div class="like-container">
+        <button id="like-btn" class="like-btn">
+          ❤️ <span id="like-count">0</span> Likes
+        </button>
+      </div>
+    </article>
+    
+    <article class="card">
+      <h2>Explore o Cosmos Digital</h2>
+      <p>
+        Adicione mais conteúdo aqui para testar a rolagem da página e o funcionamento do botão de voltar ao topo!
+      </p>
+    </article>
+  </main>
+
+  <button id="back-to-top" title="Voltar ao topo">🚀</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
